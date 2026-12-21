@@ -12,7 +12,7 @@
 
 | 内容 | 路径 |
 | --- | --- |
-| PRD | [好好-prd与测试优化.md](好好-prd与测试优化.md) |
+| PRD | [好好-prd与测试优化.md]([好好-prd与测试优化.md](https://github.com/joyeuxgentil0921-alt/haohao-medication/tree/main/%E5%A5%BD%E5%A5%BD-prd%E4%B8%8E%E6%B5%8B%E8%AF%95%E4%BC%98%E5%8C%96)) |
 | 调研分析 | [好好-调研分析/好好-调研分析.md](好好-调研分析/好好-调研分析.md) |
 | 原型图 | [原型图/](原型图/) |
 | HTML 预览 | [点击在线体验](https://joyeuxgentil0921-alt.github.io/haohao-medication/) |
